@@ -1,4 +1,8 @@
 export const skills = [
+  // Martech
+  { name: "Tealium",         group: "other" },
+  { name: "Adobe Analytics", group: "other" },
+
   // Core — backend + database
   { name: "Laravel",    group: "core" },
   { name: "PHP",        group: "core" },
