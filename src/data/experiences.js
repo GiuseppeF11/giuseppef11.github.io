@@ -15,11 +15,24 @@ import { TbCertificate } from "react-icons/tb";
 import HDI_Certificate from "../assets/documents/HDI.jpeg";
 import LogoMetEvolution from "../assets/logos/met-evolution.webp";
 import LogoMisericordia from "../assets/logos/misericordia.webp";
+import LogoSoftlab from "../assets/logos/softlab.webp";
+import LogoTimeflow from "../assets/logos/timeflow.webp";
 
 export const experiences = [
   {
-    start: "09/2026",
+    start: "12/2026",
     end: "In corso",
+    url: "https://soft.it/softlab-spa/en/homepage-softlab/",
+    title: "Apprendista Senior Consultant",
+    agency: "Softlab SPA",
+    details: "Consulenza in ambito Martech: implementazione e gestione di soluzioni di tag management e web analytics per i clienti, curando l'analisi dei requisiti e il rapporto diretto con il cliente.",
+    documentations: [],
+    categories: ["Tealium", "Adobe Analytics", "JavaScript", "Martech", "Consulenza"],
+    logo: LogoSoftlab,
+  },
+  {
+    start: "09/2026",
+    end: "11/2026",
     url: "https://www.metevolution.it/",
     title: "Technical Support Specialist & Tutor",
     agency: "MET-EVOLUTION SRL",
@@ -37,6 +50,7 @@ export const experiences = [
     details: "Piattaforma SaaS di Workforce e Vendor Management basata su AI per la ricerca, selezione e gestione delle risorse per aziende e fornitori di servizi professionali",
     documentations: [],
     categories: ["PHP", "Laravel", "Docker", "AWS"],
+    logo: LogoTimeflow,
   },
   {
     start: "09/2022",

@@ -8,7 +8,8 @@ const PARAGRAPHS_META = [
   { label: "Consulenza assicurativa" },
   { label: "Formazione"              },
   { label: "Timeflow Srl"            },
-  { label: "MET-EVOLUTION", current: true },
+  { label: "MET-EVOLUTION"           },
+  { label: "Softlab SPA", current: true },
   { label: "Obiettivi"               },
 ];
 

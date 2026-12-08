@@ -8,7 +8,7 @@ export const profile = {
   role: "Full-Stack Developer",
   tagline:
     "Sviluppo applicazioni web dall'analisi tecnica al rilascio: backend in Laravel e PHP, interfacce in React e Vue, deploy con Docker e AWS.",
-  available: true,
+  available: false,
   availabilityLabel: "Disponibile per nuove opportunità",
   cv: CV,
   cvFileName: "Giuseppe Failla CV.pdf",

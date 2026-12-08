@@ -29,13 +29,20 @@ export const abouts = [
     ],
   },
   {
-    text: "Da settembre 2026 sono Technical Support Specialist & Tutor in MET-EVOLUTION: coordino i corsi di formazione in meteorologia su Moodle, supporto docenti e corsisti e contribuisco allo sviluppo del sito aziendale.",
+    text: "Tra settembre e novembre 2026 sono stato Technical Support Specialist & Tutor in MET-EVOLUTION: ho coordinato i corsi di formazione in meteorologia su Moodle, supportato docenti e corsisti e contribuito allo sviluppo del sito aziendale.",
     links: [
       { word: "MET-EVOLUTION", url: "https://www.metevolution.it/" },
     ],
   },
   {
-    text: "Nel tempo libero costruisco progetti personali: l'ultimo è DiTacco, una web app PWA per organizzare tornei di calcetto tra amici. Il mio obiettivo è continuare a crescere in contesti sfidanti, puntando a diventare una figura di riferimento in team strutturati e orientati all'innovazione.",
+    text: "Dal 1° dicembre 2026 sono entrato in Softlab SPA come Apprendista Senior Consultant in ambito Martech: lavoro con Tealium, Adobe Analytics e JavaScript e curo le interazioni con il cliente, unendo le competenze tecniche maturate nello sviluppo all'esperienza nella consulenza.",
+    links: [
+      { word: "Softlab SPA", url: "https://soft.it/softlab-spa/en/homepage-softlab/" },
+      { word: "Martech", url: "#" },
+    ],
+  },
+  {
+    text: "Nel tempo libero costruisco progetti personali: l'ultimo è DiTacco, una web app PWA per organizzare tornei di calcetto tra amici. Il mio obiettivo è consolidare il mio percorso nel Martech e continuare a crescere in contesti sfidanti, puntando a diventare una figura di riferimento in team strutturati e orientati all'innovazione.",
     links: [
       { word: "DiTacco", url: "https://ditacco.it" },
     ],
